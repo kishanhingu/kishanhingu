@@ -1,75 +1,42 @@
-# Nuxt Minimal Starter
+# 👨‍💻 Kishan Hingu — Personal Portfolio
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Welcome to the official repository of my personal portfolio website. This is a modern, high-performance web application designed to showcase my journey, projects, technical skills, and professional experience as a developer.
 
-## Setup
+---
 
-Make sure to install dependencies:
+## ✨ Overview
 
-```bash
-# npm
-npm install
+This website serves as my digital home on the web. It is built to offer a fast, premium, and fully responsive user experience, featuring interactive elements, elegant design, and seamless navigation. 
 
-# pnpm
-pnpm install
+### Key Sections:
+- **👋 Introduction / Hero**: A welcoming space that captures my professional profile, main focus areas, and quick links.
+- **🛠️ Tech Stack & Skills**: A detailed view of the technologies, tools, and languages I specialize in.
+- **📁 Projects Showcase**: A curated gallery of my projects, featuring clean layouts, live demo links, and repository access.
+- **💼 Experience / Timeline**: A chronological history of my professional roles, key contributions, and accomplishments.
+- **✉️ Contact & Socials**: A direct way for recruiters, collaborators, and clients to get in touch.
 
-# yarn
-yarn install
+---
 
-# bun
-bun install
-```
+## 🚀 Technology Stack & Architecture
 
-## Development Server
+The application is engineered using cutting-edge frontend technologies for optimal performance, maintainability, and responsiveness.
 
-Start the development server on `http://localhost:3000`:
+- **Framework:** [Nuxt 3](https://nuxt.com/) (Vue 3 Meta-Framework) utilizing server-side rendering (SSR) and static site generation (SSG) capabilities.
+- **Styling:** [Tailwind CSS v4](https://tailwindcss.com/) for a sleek, modern utility-first styling system and highly responsive UI.
+- **Build Tool:** [Vite](https://vitejs.dev/) for extremely fast development cycles and optimized production bundling.
+- **Language:** [TypeScript](https://www.typescriptlang.org/) ensuring type safety, better developer experience, and robust code.
 
-```bash
-# npm
-npm run dev
+---
 
-# pnpm
-pnpm dev
+## 🎨 Design Philosophy & UX
 
-# yarn
-yarn dev
+- **Premium Aesthetics:** Sleek design with carefully selected typography, harmonious colors, and clean spacing.
+- **Dynamic Interactions:** Interactive hover states, subtle micro-animations, and smooth transitions to keep the interface engaging.
+- **Responsiveness First:** Fully optimized for seamless viewing across all device form factors (mobile, tablet, and desktop).
+- **SEO & Accessibility:** Designed with SEO best practices and clean semantic HTML to ensure discoverability and usability.
 
-# bun
-bun run dev
-```
+---
 
-## Production
+## 📝 License
 
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+This project is open-source and available under the [MIT License](LICENSE). Feel free to customize and use it for your own portfolio.

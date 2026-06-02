@@ -1,5 +1,5 @@
 <template>
-  <h1 class="text-3xl font-bold underline">
-    Hello world!
-  </h1>
+  <div class="min-h-screen flex flex-col bg-header-bg text-text-active">
+    <Navbar />
+  </div>
 </template>
