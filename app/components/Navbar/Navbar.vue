@@ -17,13 +17,12 @@ const toggleMobileMenu = () => {
 </script>
 
 <template>
-  <header class="sticky top-0 z-50 w-full bg-header-bg border-b border-white/5 transition-all duration-300">
-    <div class="mx-auto max-w-7xl px-6 h-20 flex items-center justify-between">
+  <header class="fixed top-0 left-0 z-50 w-full bg-black/10 border-b border-white/5 backdrop-blur-md transition-all duration-300">
+    <div class="mx-auto max-w-7xl px-6 h-16 flex items-center justify-between">
       <!-- Logo -->
       <a href="/" class="flex items-center gap-2 group focus:outline-none">
-        <span class="font-logo text-xl font-bold tracking-tight select-none">
-          <span class="text-brand-cyan transition-colors duration-300 group-hover:opacity-90">Kishan</span><!--
-       --><span class="text-brand-purple transition-colors duration-300 group-hover:opacity-90"> Hingu</span>
+        <span class="font-logo text-base font-semibold tracking-wide select-none bg-gradient-to-r from-brand-cyan via-brand-purple to-brand-cyan bg-clip-text text-transparent transition-opacity duration-300 group-hover:opacity-80">
+          Kishan Hingu
         </span>
       </a>
 
@@ -33,7 +32,7 @@ const toggleMobileMenu = () => {
           v-for="item in navItems"
           :key="item.name"
           :href="item.href"
-          class="font-sans text-[15px] font-medium text-text-muted hover:text-text-active transition-all duration-200 focus:outline-none focus-visible:text-text-active"
+          class="text-sm font-medium text-text-muted hover:text-text-active transition-all duration-200 focus:outline-none focus-visible:text-text-active"
         >
           {{ item.name }}
         </a>
@@ -74,14 +73,14 @@ const toggleMobileMenu = () => {
     >
       <div
         v-if="isMobileMenuOpen"
-        class="md:hidden w-full absolute top-20 left-0 bg-header-bg border-b border-white/5 px-6 py-6 flex flex-col gap-5 shadow-2xl"
+        class="md:hidden w-full absolute top-16 left-0 bg-[#0c0c0e]/95 backdrop-blur-lg border-b border-white/5 px-6 py-6 flex flex-col gap-5 shadow-2xl"
       >
         <a
           v-for="item in navItems"
           :key="item.name"
           :href="item.href"
           @click="isMobileMenuOpen = false"
-          class="font-sans text-base font-medium text-text-muted hover:text-text-active transition-all duration-200 py-1"
+          class="text-base font-medium text-text-muted hover:text-text-active transition-all duration-200 py-1"
         >
           {{ item.name }}
         </a>
