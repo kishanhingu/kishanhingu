@@ -224,7 +224,7 @@
         </a>
 
         <!-- GitHub Icon Link (Raw SVG, no background circle) -->
-        <a href="https://github.com/aaabadcode" target="_blank" rel="noopener noreferrer"
+        <a href="https://github.com/kishanhingu" target="_blank" rel="noopener noreferrer"
           class="text-[#eaeaea] hover:text-white transition-colors duration-200 active:scale-95"
           aria-label="GitHub Profile">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
@@ -234,7 +234,7 @@
         </a>
 
         <!-- LinkedIn Icon Link (Raw SVG, no background circle) -->
-        <a href="https://linkedin.com/in/aaabadcode" target="_blank" rel="noopener noreferrer"
+        <a href="https://www.linkedin.com/in/kishan-hingu-36a147329/" target="_blank" rel="noopener noreferrer"
           class="text-[#eaeaea] hover:text-white transition-colors duration-200 active:scale-95"
           aria-label="LinkedIn Profile">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
