@@ -1,19 +1,21 @@
-/* Local Geist Font Imports */
-@import "@fontsource/geist/300.css";
-@import "@fontsource/geist/400.css";
-@import "@fontsource/geist/500.css";
-@import "@fontsource/geist/600.css";
-@import "@fontsource/geist/700.css";
-@import "@fontsource/geist/800.css";
-
-/* Local Outfit Font Imports (Fallback) */
-@import "@fontsource/outfit/300.css";
-@import "@fontsource/outfit/400.css";
-@import "@fontsource/outfit/500.css";
-@import "@fontsource/outfit/600.css";
-@import "@fontsource/outfit/700.css";
-
-:root {
-  --font-main: 'Geist', 'Outfit', system-ui, -apple-system, sans-serif;
+/* Nantes Custom Font definition */
+@font-face {
+  font-family: 'Nantes';
+  src: local('Nantes Regular'),
+    local('Nantes-Regular'),
+    url('/fonts/Nantes-Regular.woff2') format('woff2'),
+    url('/fonts/Nantes-Regular.woff') format('woff'),
+    url('/fonts/Nantes-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
+/* Local JetBrains Mono Font Imports */
+@import "@fontsource/jetbrains-mono/400.css";
+@import "@fontsource/jetbrains-mono/700.css";
+
+:root {
+  --font-main: 'Nantes', Georgia, serif;
+  --font-logo: "JetBrains Mono", ui-monospace, monospace;
+}

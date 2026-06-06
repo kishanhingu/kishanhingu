@@ -10,9 +10,7 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
-    "@fontsource/geist": "^5.2.9",
     "@fontsource/jetbrains-mono": "^5.2.8",
-    "@fontsource/outfit": "^5.2.8",
     "@tailwindcss/vite": "^4.3.0",
     "nuxt": "^4.4.6",
     "tailwindcss": "^4.3.0",
