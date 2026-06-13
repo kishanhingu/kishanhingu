@@ -26,6 +26,7 @@
 /* Base Body Styles */
 html {
   min-height: 100dvh;
+  scroll-behavior: smooth;
 }
 
 body {
