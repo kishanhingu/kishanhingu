@@ -168,10 +168,10 @@
 
     <!-- Glowing Accent Radial Gradients (Behind content, low-opacity neon glow) -->
     <div
-      class="absolute top-[25%] left-[20%] w-[350px] h-[350px] md:w-[650px] md:h-[650px] bg-brand-cyan/10 rounded-full blur-[100px] md:blur-[130px] pointer-events-none z-0">
+      class="absolute top-[25%] left-[20%] w-80 h-80 md:w-160 md:h-160 bg-brand-cyan/10 rounded-full blur-3xl pointer-events-none z-0">
     </div>
     <div
-      class="absolute bottom-[25%] right-[20%] w-[350px] h-[350px] md:w-[650px] md:h-[650px] bg-brand-purple/10 rounded-full blur-[100px] md:blur-[130px] pointer-events-none z-0">
+      class="absolute bottom-[25%] right-[20%] w-80 h-80 md:w-160 md:h-160 bg-brand-purple/10 rounded-full blur-3xl pointer-events-none z-0">
     </div>
 
     <!-- Content Container -->
