@@ -1,26 +1,13 @@
-# kishanhingu / portfolio-site
+<p align="center">
+  <img src="https://img.shields.io/badge/%E2%97%8F%20Available%20for%20new%20projects-10b981?style=flat-square" alt="Available for new projects">
+</p>
 
 <p align="center">
-  <svg width="450" height="70" viewBox="0 0 450 70" xmlns="http://www.w3.org/2000/svg">
-    <defs>
-      <linearGradient id="brand-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-        <stop offset="0%" stop-color="#00bcd4" />
-        <stop offset="50%" stop-color="#5ea2ff" />
-        <stop offset="100%" stop-color="#a855f7" />
-      </linearGradient>
-    </defs>
-    <text x="50%" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="46" fill="url(#brand-grad)" text-anchor="middle">
-      Kishan Hingu
-    </text>
-  </svg>
+  <img src="public/images/name_banner.svg" alt="Kishan Hingu" width="450">
 </p>
 
 <p align="center">
   <code>Vue.js Developer | Laravel Developer | Full Stack Web Developer</code>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/%E2%97%8F%20Available%20for%20new%20projects-10b981?style=flat-square" alt="Available for new projects">
 </p>
 
 <p align="center">
