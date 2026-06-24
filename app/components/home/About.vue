@@ -1,46 +1,7 @@
 <script setup>
-import { computed } from 'vue'
 import aboutImg from '~/assets/images/about-img.webp'
 
-// Dynamic experience calculation starting from Jan 1st, 2026
-const experience = computed(() => {
-  const startDate = new Date('2026-01-01')
-  const currentDate = new Date()
-
-  const yearsDiff = currentDate.getFullYear() - startDate.getFullYear()
-  const monthsDiff = currentDate.getMonth() - startDate.getMonth()
-
-  // Calculate total months of experience
-  let totalMonths = yearsDiff * 12 + monthsDiff
-
-  // Adjust if current day is before start day (to count full months)
-  if (currentDate.getDate() < startDate.getDate()) {
-    totalMonths--
-  }
-
-  if (totalMonths < 12) {
-    return {
-      value: `${totalMonths}+`,
-      label: totalMonths === 1 ? 'Month Experience' : 'Months Experience'
-    }
-  } else {
-    const expYears = Math.floor(totalMonths / 12)
-    const remainingMonths = totalMonths % 12
-    if (remainingMonths === 0) {
-      return {
-        value: `${expYears}+`,
-        label: expYears === 1 ? 'Year Experience' : 'Years Experience'
-      }
-    } else {
-      const decimalYears = (totalMonths / 12).toFixed(1)
-      const displayYears = decimalYears.endsWith('.0') ? parseInt(decimalYears) : decimalYears
-      return {
-        value: `${displayYears}+`,
-        label: 'Years Experience'
-      }
-    }
-  }
-})
+const { totalExperience: experience } = useExperience()
 </script>
 
 <template>
