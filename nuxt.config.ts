@@ -16,7 +16,6 @@ export default defineNuxtConfig({
       ],
     },
   },
-  modules: ['@vercel/analytics'],
   runtimeConfig: {
     public: {
       emailjsServiceId: process.env.NUXT_PUBLIC_EMAILJS_SERVICE_ID,

@@ -12,7 +12,6 @@
   "dependencies": {
     "@fontsource/jetbrains-mono": "^5.2.8",
     "@tailwindcss/vite": "^4.3.0",
-    "@vercel/analytics": "^2.0.1",
     "nuxt": "^4.4.6",
     "tailwindcss": "^4.3.0",
     "vue": "^3.5.34",
