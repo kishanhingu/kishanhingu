@@ -1,5 +1,6 @@
 <script setup>
 import { ref, onMounted } from 'vue'
+import { sendContactEmail } from '~/services/email'
 
 const isMounted = ref(false)
 
@@ -27,7 +28,7 @@ const validateEmail = (email) => {
   return re.test(email)
 }
 
-const handleSubmit = () => {
+const handleSubmit = async () => {
   errors.value = {}
   
   if (!form.value.name.trim()) {
@@ -42,13 +43,18 @@ const handleSubmit = () => {
     errors.value.message = 'Message is required'
   }
 
-  // If no errors, simulate form submission
+  // If no errors, process form submission via EmailJS service
   if (Object.keys(errors.value).length === 0) {
     isSubmitting.value = true
     
-    // Simulate API network latency
-    setTimeout(() => {
-      isSubmitting.value = false
+    try {
+      await sendContactEmail(
+        form.value.name,
+        form.value.email,
+        form.value.subject,
+        form.value.message
+      )
+
       isSubmitted.value = true
       // Reset form
       form.value = {
@@ -57,7 +63,16 @@ const handleSubmit = () => {
         subject: '',
         message: ''
       }
-    }, 1800)
+    } catch (err) {
+      console.error('EmailJS error:', err)
+      if (err.message && err.message.includes('keys are missing')) {
+        errors.value.submit = 'Form submission is temporarily unavailable (configuration missing). Please contact direct email instead.'
+      } else {
+        errors.value.submit = 'Failed to transmit message. Please verify your internet connection or email directly.'
+      }
+    } finally {
+      isSubmitting.value = false
+    }
   }
 }
 
@@ -299,6 +314,11 @@ const handleReset = () => {
                       :class="errors.message ? 'border-red-500/50' : 'border-white/10'"
                     ></textarea>
                     <span v-if="errors.message" class="text-xs text-red-500 font-light mt-0.5">{{ errors.message }}</span>
+                  </div>
+
+                  <!-- Submission Error Message -->
+                  <div v-if="errors.submit" class="p-3 rounded-lg bg-red-500/10 border border-red-500/20 text-red-500 text-xs font-light leading-relaxed">
+                    {{ errors.submit }}
                   </div>
 
                   <!-- Submit Button -->
