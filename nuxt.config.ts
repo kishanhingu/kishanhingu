@@ -12,7 +12,7 @@ export default defineNuxtConfig({
         { name: 'description', content: 'Professional portfolio of Kishan Hingu, Full Stack Web Developer.' }
       ],
       link: [
-        { rel: 'icon', type: 'image/png', href: '/favicon.png' }
+        { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg?v=3' }
       ]
     }
   },
