@@ -7,12 +7,19 @@ export default defineNuxtConfig({
   css: ['~/assets/css/main.css'],
   app: {
     head: {
-      title: 'Kishan Hingu | Full Stack Web Developer',
+      title: 'Kishan Hingu — Full Stack Developer, Laravel & Nuxt.js',
+      htmlAttrs: {
+        lang: 'en'
+      },
       meta: [
-        { name: 'description', content: 'Professional portfolio of Kishan Hingu, Full Stack Web Developer.' }
+        { charset: 'utf-8' },
+        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+        { name: 'description', content: 'Kishan Hingu is a Full Stack Developer specializing in Laravel and Nuxt.js. I design high-performance web systems and responsive frontends. Explore my work.' },
+        { name: 'format-detection', content: 'telephone=no' }
       ],
       link: [
-        { rel: 'icon', type: 'image/png', href: '/favicon.png' }
+        { rel: 'icon', type: 'image/png', href: '/favicon.png' },
+        { rel: 'canonical', href: 'https://kishan-hingu.vercel.app/' }
       ]
     }
   },

@@ -1,2 +1,13 @@
-User-Agent: *
-Disallow:
+# Host
+Host: https://kishan-hingu.vercel.app
+
+# Allow all crawlers, including standard search engines and AI agents
+User-agent: *
+Allow: /
+Allow: /_nuxt/
+Allow: /images/
+Allow: /fonts/
+Disallow: /_nuxt/*.json$
+
+# Sitemap
+Sitemap: https://kishan-hingu.vercel.app/sitemap.xml
