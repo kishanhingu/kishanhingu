@@ -18,9 +18,11 @@ export default defineNuxtConfig({
         { name: 'format-detection', content: 'telephone=no' }
       ],
       link: [
-        { rel: 'icon', type: 'image/png', href: '/favicon.png', sizes: '48x48' },
+        { rel: 'icon', type: 'image/png', href: '/favicon-48.png', sizes: '48x48' },
+        { rel: 'icon', type: 'image/png', href: '/favicon-96.png', sizes: '96x96' },
+        { rel: 'icon', type: 'image/png', href: '/favicon-192.png', sizes: '192x192' },
         { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
-        { rel: 'apple-touch-icon', href: '/favicon.png' },
+        { rel: 'apple-touch-icon', href: '/favicon-192.png' },
         { rel: 'canonical', href: 'https://kishan-hingu.vercel.app/' }
       ]
     }
