@@ -16,7 +16,7 @@ export default defineNuxtConfig({
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         { name: 'description', content: 'Kishan Hingu is a Full Stack Developer specializing in Laravel and Nuxt.js. I design high-performance web systems and responsive frontends. Explore my work.' },
         { name: 'format-detection', content: 'telephone=no' },
-        { name: 'google-site-verification', content: '0fdb4856a3653843' }
+        { name: 'google-site-verification', content: 'm7fs8Fe8UYMBGZMEMOQERtG_tKpbA_Y5u7zriDmbQ9w' }
       ],
       link: [
         { rel: 'icon', type: 'image/png', href: '/favicon-48.png', sizes: '48x48' },
